@@ -1,0 +1,73 @@
+body{
+    background-color: beige;
+}
+#hero{
+    background-image: url(https://www.telefonica.com/es/wp-content/uploads/sites/4/2023/02/Profundo-mar-azul-Deep-blue-sea.jpg?w=1224&h=673&crop=1);
+    background-size: cover;
+    position: center;
+    height: 500px;
+}
+.colorblanco{
+    color: white;
+}
+
+.card-body h5:first-of-type {
+    font-size: 2.2rem;
+    font-weight: bold;
+}
+
+.card-body h5:last-of-type {
+    font-size: 1.1rem; 
+    color: #6c757d; 
+}
+.bi {    
+    font-size: 4rem;  
+    color: blue; 
+    margin-bottom: 0.5rem; 
+}
+.card-body i {
+    font-size: 4rem;
+    color: blue;
+}
+.coloratras{
+    background-color: rgb(218, 213, 213);
+}
+#mc_embed_signup{
+    
+    clear:left; 
+    font:14px Helvetica,Arial,sans-serif; 
+    width: 600px;
+    
+}
+#mc_embed_signup {
+    text-align: center;
+}
+.footer-custom {
+    background-color: #f8f8f8;
+}
+
+.copyright-text {
+    font-size: 1rem;
+    color: #6c757d !important;
+}
+
+.social-icons a {
+    transition: color 0.3s;
+}
+
+.blue-icon {
+    color: #007bff;
+    font-size: 1.5rem;
+}
+
+.instagram-border {
+    color: transparent;
+    border: 2px solid #007bff;
+    border-radius: 4px;
+    padding: 2px 4px;
+}
+
+.instagram-border::before {
+    color: #007bff;
+    border: none;
+}
